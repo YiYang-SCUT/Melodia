@@ -1,0 +1,15 @@
+{
+  "origin_prompt": "a typical jazz music",
+  "edited_prompts": [
+    "a typical blues music",
+    "a typical classical music",
+    "a typical country music",
+    "a typical electronic music",
+    "a typical folk music",
+    "a typical funk music",
+    "a typical metal music",
+    "a typical punk music",
+    "a typical reggae music",
+    "a typical rock music"
+  ]
+}
